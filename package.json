@@ -1,0 +1,25 @@
+{
+  "name": "com.normalcoco.combat2d",
+  "version": "0.1.0-preview.1",
+  "displayName": "2D Combat Toolkit",
+  "description": "A small, input-agnostic Unity toolkit for melee hit detection, health, parry windows, knockback and hit stop.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Normalcoco",
+    "url": "https://github.com/Normalcoco"
+  },
+  "license": "MIT",
+  "keywords": [
+    "2d",
+    "combat",
+    "action",
+    "hitbox"
+  ],
+  "samples": [
+    {
+      "displayName": "Combat Sandbox",
+      "description": "An asset-free, interactive combat playground.",
+      "path": "Samples~/Combat Sandbox"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Normalcoco.Combat2D.Tests",
+  "references": [
+    "Normalcoco.Combat2D"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}
